@@ -1,0 +1,121 @@
+body {
+  background-color: #ffffff;
+  text-align: center;
+}
+div {
+  height: 800px;
+  width: 400px;
+  background-color: #ff0000;
+  color: #ffffff;
+  text-align: center;
+  border-radius: 20px;
+  margin: 20px auto;
+  padding: 10px 20px 30px;
+  box-shadow: 5px 10px 15px black;
+  box-sizing: border-box; 
+}
+h6 {
+  font-family: sans-serif;
+   
+}
+#l {
+  color: gold;
+   font-family: cursive;
+   font-size: 10px;
+   font-size: 50px;
+   margin-top: -10px;
+}
+
+h1 {
+   font-size: 50px;
+   font-family: sans-serif;
+   margin-top: -40px;
+/*     margin-left: 10px; */
+   text-align: center;
+    
+}
+#p{
+   color: goldenrod;
+}
+#s{
+   color: goldenrod;
+   font-family: sans-serif;
+}
+.a{
+  font-family: sans-serif;
+}
+h3 {
+  font-family: sans-serif;
+}
+img {
+  width: 200px;
+   
+}
+
+/* @media(min-width:320px){
+    div {
+   height: 700px;
+   width: 320px;
+   margin-left: 7px;
+   margin-right: 7px;
+   background-color: rgb(0, 0, 0);
+        
+    } 
+    #l{
+    padding-right: 2px;
+    }
+   h1 {
+
+    text-align: center; 
+   }
+} */
+
+@media(min-width:320px) and (max-width:480px){
+    div{
+        width:300px;
+        height:450px;
+        font-size: 80px;
+        background-color: brown;
+    }
+    h6 {
+      color: #0000ff;
+      font-size: 20px;
+        
+       
+    }
+    #l{
+        font-size: 16px;  
+    }
+    h1 {
+      font-size: 15px;
+      padding: 7px;
+      margin-bottom: 5px;
+      margin-top: 5px;
+    }
+    img{
+        height: 90px;
+        width: 90px;
+        margin-right: 5px;
+    }
+    #p{
+        font-size: 15px;
+        margin-top: 10px;
+        color: darkturquoise;
+    }
+    h3 {
+      font-size: 15px;
+        margin-bottom: 5px;
+        color: darkcyan;
+    }
+    #s{
+        font-size: 10px;
+        
+    }
+    .a{
+        font-size: 8px;
+    }
+}
+
+
+
+
